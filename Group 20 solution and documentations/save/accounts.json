@@ -1,0 +1,13 @@
+{
+  "Lydia": {
+    "name": "Lydia",
+    "username": "Lydia",
+    "password": "Lydia02@",
+    "wins": 0,
+    "losses": 1,
+    "plays": 1,
+    "session_wins": 0,
+    "session_losses": 0,
+    "session_plays": 0
+  }
+}
